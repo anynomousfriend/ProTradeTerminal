@@ -1,6 +1,6 @@
 <div align="center">
   <h1>ProTradeTerminal 📈</h1>
-  <p>A modern, high-performance professional trading terminal built with Next.js, React, and Lightweight Charts. Perfect for technical analysis and viewing financial data.</p>
+  <p>An advanced financial charting interface featuring high-fidelity candlestick charts, custom indicators, and interactive drawing tools. Designed to deliver clean, data-dense multi-chart layouts while improving usability and visual clarity for complex financial data interactions (zoom, pan, crosshair, tooltips).</p>
 </div>
 
 ---
