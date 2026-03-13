@@ -23,7 +23,7 @@ Experience the dynamic interface and interactive charting tools:
 ### Main Interface
 A clean, focused environment for your technical analysis:
 
-![Dashboard Area](public/screenshot.png)
+![Dashboard Area](public/dashboard.png)
 
 ### Drawing Tools
 Custom assets integrated directly into the dashboard toolbar:
