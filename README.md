@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <h1>ProTradeTerminal 📈</h1>
+  <p>A modern, high-performance professional trading terminal built with Next.js, React, and Lightweight Charts. Perfect for technical analysis and viewing financial data.</p>
+</div>
 
-## Getting Started
+---
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Professional Charting**: Integrated Lightweight Charts for lightning-fast financial data visualizations.
+- **Custom Drawing Tools**: Built-in, intuitive tools for drawing lines and squares directly on your charts.
+- **Next.js & React 19**: Built on the bleeding edge for optimal performance and server-side rendering capabilities.
+- **Tailwind CSS v4**: Beautiful, responsive, and easily customizable styling out of the box.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Demo
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Experience the dynamic interface and interactive charting tools:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![ProTradeTerminal Demo](public/demo.gif)
 
-## Learn More
+## 📸 Dashboard Preview
 
-To learn more about Next.js, take a look at the following resources:
+### Main Interface
+A clean, focused environment for your technical analysis:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+![Dashboard Area](public/screenshot.png)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Drawing Tools
+Custom assets integrated directly into the dashboard toolbar:
 
-## Deploy on Vercel
+<img src="public/draw-tool-line.png" alt="Line Drawing Tool" width="100"/> <img src="public/draw-tool-square.png" alt="Square Drawing Tool" width="100"/>
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠 Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Framework**: Next.js 15.y / React 19
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4, PostCSS
+- **Charts**: Lightweight-Charts
+
+## 📦 Getting Started
+
+Ready to run ProTradeTerminal locally? Follow these steps:
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/your-username/protradeterminal.git
+   cd ProTradeTerminal
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+4. **Start Trading**:
+   Open your browser and visit `http://localhost:3000` to see the application in action.
+
+## 📜 License
+
+This project is open-source and available under the [MIT License](LICENSE).
