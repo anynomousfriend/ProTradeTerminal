@@ -73,12 +73,10 @@ export default function TradingTerminal() {
       <nav className="h-[56px] bg-[#23262F] flex items-center justify-between px-6 fade-in relative z-50">
         <div className="flex items-center space-x-6">
           {/* Logo */}
-          <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#6C5DD3] to-[#45B2FF] flex items-center justify-center shadow-lg">
-            <div className="w-3 h-3 bg-white rounded-full opacity-80"></div>
-          </div>
+          <img src="/logo.svg" alt="ProTradeTerminal Logo" className="w-8 h-8" />
           
           <div className="flex space-x-6 text-[15px] font-medium uppercase tracking-[0.04em]">
-            <span className="text-white cursor-pointer hover:text-[#6C5DD3] transition-colors">Futures</span>
+            <span className="text-white cursor-pointer hover:text-[#6C5DD3] transition-colors">ProTradeTerminal</span>
             <span className="text-[#B1B5C3] cursor-pointer hover:text-white transition-colors">Options</span>
             <div className="flex items-center space-x-2 cursor-pointer group">
               <span className="text-[#B1B5C3] group-hover:text-white transition-colors">Earn</span>

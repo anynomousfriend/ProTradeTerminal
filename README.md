@@ -21,9 +21,11 @@ Experience the dynamic interface and interactive charting tools:
 ## 📸 Dashboard Preview
 
 ### Main Interface
-A clean, focused environment for your technical analysis:
+A clean, focused environment for your technical analysis, featuring multi-layout support (Single, Split, and Grid views):
 
-![Dashboard Area](public/dashboard.png)
+![Dashboard Area Single](public/Updated-dashboard01.png)
+![Dashboard Area Split](public/Updated-dashboard02.png)
+![Dashboard Area Grid](public/Updated-dashboard03.png)
 
 ### Drawing Tools
 Custom assets integrated directly into the dashboard toolbar:
