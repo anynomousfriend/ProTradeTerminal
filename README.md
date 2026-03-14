@@ -16,7 +16,7 @@
 
 Experience the dynamic interface and interactive charting tools:
 
-![ProTradeTerminal Demo](public/demo.gif)
+![ProTradeTerminal Demo](public/Demo.gif)
 
 ## 📸 Dashboard Preview
 
