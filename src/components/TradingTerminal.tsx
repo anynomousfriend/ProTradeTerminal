@@ -70,7 +70,7 @@ export default function TradingTerminal() {
     <div className="w-full min-h-screen bg-[#181A20] flex flex-col text-sm relative z-10">
       
       {/* 1. Navigation Bar */}
-      <nav className="h-[56px] bg-[#23262F] flex items-center justify-between px-6 fade-in">
+      <nav className="h-[56px] bg-[#23262F] flex items-center justify-between px-6 fade-in relative z-50">
         <div className="flex items-center space-x-6">
           {/* Logo */}
           <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-[#6C5DD3] to-[#45B2FF] flex items-center justify-center shadow-lg">
