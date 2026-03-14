@@ -24,3 +24,87 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #373A43; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4b4e58; }
+
+/* Animations mimicking GSAP specs */
+.fade-in { animation: fadeIn 0.4s ease-out forwards; opacity: 0; }
+.slide-up { animation: slideUp 0.5s ease-out forwards; opacity: 0; transform: translateY(20px); }
+.slide-in-right { animation: slideInRight 0.5s ease-out forwards; opacity: 0; transform: translateX(30px); }
+
+@keyframes fadeIn { to { opacity: 1; } }
+@keyframes slideUp { to { opacity: 1; transform: translateY(0); } }
+@keyframes slideInRight { to { opacity: 1; transform: translateX(0); } }
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+
+.row-stagger:nth-child(1) { animation-delay: 0.35s; }
+.row-stagger:nth-child(2) { animation-delay: 0.40s; }
+.row-stagger:nth-child(3) { animation-delay: 0.45s; }
+.row-stagger:nth-child(4) { animation-delay: 0.50s; }
+
+/* Interactions */
+.btn-hover { transition: all 0.2s ease; }
+.btn-hover:hover { transform: scale(1.04); box-shadow: 0 0 0 2px #6C5DD3; z-index: 10; }
+.btn-hover-purple { transition: all 0.2s ease; }
+.btn-hover-purple:hover { transform: scale(1.03); box-shadow: 0 0 8px 0 #6C5DD3; }
+
+.tab-underline {
+  position: relative;
+}
+.tab-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #6C5DD3;
+  transform: scaleX(0);
+  transition: transform 0.2s cubic-bezier(0.4,0,0.2,1);
+  transform-origin: left;
+}
+.tab-underline.active::after {
+  transform: scaleX(1);
+}
+
+/* Custom Checkbox */
+.custom-checkbox {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background-color: #181A20;
+  border: 1px solid #23262F;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.custom-checkbox:checked {
+  background-color: #6C5DD3;
+  border-color: #6C5DD3;
+}
+.custom-checkbox:checked::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Toast Notification */
+.toast-container { position: fixed; top: 24px; right: 24px; z-index: 50; display: flex; flex-direction: column; gap: 8px; }
+.toast { padding: 12px 20px; border-radius: 8px; font-weight: 500; font-size: 14px; color: white; display: flex; align-items: center; gap: 8px; box-shadow: 0 8px 32px rgba(0,0,0,0.4); animation: slideInRight 0.3s ease-out forwards; }
+.toast.success { background-color: #00C076; }
+.toast.error { background-color: #FF5B5B; }
+.toast.info { background-color: #6C5DD3; }
